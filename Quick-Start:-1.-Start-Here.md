@@ -1,11 +1,12 @@
 
 
-## Harmony patcher:
-
-[https://github.com/pardeike/Harmony/wiki/Patching](https://github.com/pardeike/Harmony/wiki/Patching)
 
 
 ## Tools You Will Need
+
+### Harmony patcher:
+
+[https://github.com/pardeike/Harmony/wiki/Patching](https://github.com/pardeike/Harmony/wiki/Patching)
 
 
 ### dnSpy
@@ -23,7 +24,7 @@ This will help you dig into the various assets and resources bundled up by unity
 
 
 
-### Unity **2018**.2.5f1 {#unity-2018-2-5f1}
+### Unity **2018**.2.5f1
 
 This is the version of Unity that our game is built in. The Toolkit also expects to run in this version. Using a different version is not supported and you may have unexpected results.
 
