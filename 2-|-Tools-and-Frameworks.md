@@ -1,3 +1,11 @@
+- [Tools and Frameworks](#tools-and-frameworks)
+  * [**Introduction**](#--introduction--)
+  * [Frameworks/APIs](#frameworks-apis)
+    + [InterModComm by Zat (Mo)](#intermodcomm-by-zat--mo-)
+    + [ModMenu API by Zat (Mo)](#modmenu-api-by-zat--mo-)
+    + [BuildingFramework by Agentfox and MrSlooth](#buildingframework-by-agentfox-and-mrslooth)
+
+
 # Tools and Frameworks
 ##  **Introduction**
 
