@@ -1,5 +1,5 @@
 
-
+![](wikiimages/gettingstarted/1.png)
 
 
 ## Tools You Will Need
@@ -98,10 +98,7 @@ File >> New >> Project
 
 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/How-To1.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/How-To1.png "image_tooltip")
+![](wikiimages/gettingstarted/1.png)
 
 
 Be sure the .NET framework version the project is targeting is 4.5. There is no requirement about where to save the project. Next, open the solution explorer and right-click References, click “Add references”.
