@@ -1,4 +1,3 @@
-# FAQs
 ## How do I read the game's code?
 [dnSpy](https://github.com/LionShield/Kingdoms-and-Castles-Toolkit/wiki/1.-Getting-Started#dnspy) is the best tool to use to decompile the game. Just download it and then open `~\steamapps\common\Kingdoms and Castles\KingdomsAndCastles_Data\Managed\Assembly-CSharp.dll`
 
