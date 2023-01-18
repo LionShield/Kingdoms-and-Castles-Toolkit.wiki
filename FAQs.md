@@ -98,12 +98,12 @@ The second file system is cleaner but when loading AssetBundles instead of doing
 `info.json` is used by the game to show mod information about your mod when it is loaded locally (So when you are making it). When it is downloaded from the Steam Workshop this file is not used and info you supplied when uploading the mod is used instead. (Optional) 
 `MyCSFile.cs` is a C# (C-Sharp) file that you made that contains your mod's code. You can have as many of these as you like. **Kingdoms and Castles takes uncompiled .cs files not compiled dlls**.
 
-### When creating my AssetBundle it is not generating all of the folders (linux, osx, win32, win64) or the files inside are malformed. What do I do?
+## When creating my AssetBundle it is not generating all of the folders (linux, osx, win32, win64) or the files inside are malformed. What do I do?
 Try these methods and if they don't work then ask in the Discord:
 Make sure that you have **Unity2019.4.31f1** installed. Open this link to to install it [unityhub://2019.4.31f1/bd5abf232a62](unityhub://2019.4.31f1/bd5abf232a62).
 Try uninstalling Unity and reinstalling it
 
-### How do I add a new building to the game?
+## How do I add a new building to the game?
 The following code is from the Cannon mod and is a guide only.
 ```cs
 // This code initialises all of the needed info to add the cannon building to the game. It is called in "public void Preload(KCModHelper _helper)"
@@ -192,7 +192,14 @@ public static class LocalizationManagerPatch
 }
 ```
 
-### What is the Dicord link?
+## What is the Discord link?
 https://discord.gg/kingdomsandcastles
 
 The Kingdoms and Castles discord does not allow link sharing. To avoid the automatic filter replace the dots (`.`) in the URL with spaces (` `)
+
+## How do I read other mod's code?
+If it is on GitHub simply download it as a zip and open it.  
+If it is not on GitHub but instead the steam workshop either:  
+Download the mod using https://steamworkshopdownloader.io/ and read the code there  
+  
+Or Subscribe to it on the workshop then once it has downloaded go to `~\steamapps\workshop\content\569480\<mod_id>` where the `mod_id` can be found in the URL of the workshop page for the mod. (To get the URL inside steam: Right click the background "Copy Page URL" and paste it somewhere to read it)
