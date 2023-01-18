@@ -1,6 +1,6 @@
 # Welcome to the Kingdoms and Castles Modders wiki!
 
-View the official [Modding Guide](https://github.com/LionShield/Kingdoms-and-Castles-Toolkit/wiki/1.-Getting-Started) from the developers to get started! All information there will be more recent than here so if you see differences follow the google doc!
+View the official [Modding How To](https://docs.google.com/document/d/1hRrV92_n9zuYxuB-7yCaiftzFsGEsoRRkMnTbaaKRqM/edit) from the developers to get started! All information there will be more recent than here so if you see differences follow the google doc!
 
 # Example mods  
 [ModMenu](https://github.com/BigMo/KCMods/tree/master/Scripts/ModMenu) by Zat  
