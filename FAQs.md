@@ -203,3 +203,10 @@ If it is not on GitHub but instead the steam workshop either:
 Download the mod using https://steamworkshopdownloader.io/ and read the code there  
   
 Or Subscribe to it on the workshop then once it has downloaded go to `~\steamapps\workshop\content\569480\<mod_id>` where the `mod_id` can be found in the URL of the workshop page for the mod. (To get the URL inside steam: Right click the background "Copy Page URL" and paste it somewhere to read it)
+
+## What is an "Illegal Reference"?
+The game does not allow mods to reference certain libraries for safety reasons. To remove this safety feature download [Unlocker](https://steamcommunity.com/sharedfiles/filedetails/?id=2838295779) by Zat on the worksohop.
+
+The full list of banned libraries are: (WIP)
+- `System.IO`
+- `System.Console` (Depends on `System.IO`)
