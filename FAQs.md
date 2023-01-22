@@ -38,25 +38,25 @@ If you are using AssetBundles then either:
 │  ├──linux.manifest
 │  ├──linux.manifest.meta
 │  ├──linux.meta
-│  └──<other_weirdly_named_fiels>
+│  └──<other_weirdly_named_files>
 ├──osx
 │  ├──osx
 │  ├──osx.manifest
 │  ├──osx.manifest.meta
 │  ├──osx.meta
-│  └──<other_weirdly_named_fiels>
+│  └──<other_weirdly_named_files>
 ├──win32
 │  ├──win32
 │  ├──win32.manifest
 │  ├──win32.manifest.meta
 │  ├──win32.meta
-│  └──<other_weirdly_named_fiels>
+│  └──<other_weirdly_named_files>
 └──win64
    ├──win64
    ├──win64.manifest
    ├──win64.manifest.meta
    ├──win64.meta
-   └──<other_weirdly_named_fiels>
+   └──<other_weirdly_named_files>
 ```
 or
 ```
@@ -71,25 +71,25 @@ or
    │  ├──linux.manifest
    │  ├──linux.manifest.meta
    │  ├──linux.meta
-   │  └──<other_weirdly_named_fiels>
+   │  └──<other_weirdly_named_files>
    ├──osx
    │  ├──osx
    │  ├──osx.manifest
    │  ├──osx.manifest.meta
    │  ├──osx.meta
-   │  └──<other_weirdly_named_fiels>
+   │  └──<other_weirdly_named_files>
    ├──win32
    │  ├──win32
    │  ├──win32.manifest
    │  ├──win32.manifest.meta
    │  ├──win32.meta
-   │  └──<other_weirdly_named_fiels>
+   │  └──<other_weirdly_named_files>
    └──win64
       ├──win64
       ├──win64.manifest
       ├──win64.manifest.meta
       ├──win64.meta
-      └──<other_weirdly_named_fiels>
+      └──<other_weirdly_named_files>
 ```
 The second file system is cleaner but when loading AssetBundles instead of doing `assetBundle = KCModHelper.LoadAssetBundle(_helper.modPath, "my_assetbundle_name");` you will need to do `assetBundle = KCModHelper.LoadAssetBundle($"{_helper.modPath}/AssetBundle", "my_assetbundle_name");`
 
