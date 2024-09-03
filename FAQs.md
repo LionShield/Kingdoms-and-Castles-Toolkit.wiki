@@ -1,5 +1,9 @@
 ## How do I read the game's code?
+### Windows
 [dnSpy](https://github.com/LionShield/Kingdoms-and-Castles-Toolkit/wiki/1.-Getting-Started#dnspy) is the best tool to use to decompile the game. Just download it and then open `~\steamapps\common\Kingdoms and Castles\KingdomsAndCastles_Data\Managed\Assembly-CSharp.dll`
+
+### Linux/Mac
+[AvalonianILSpy]https://github.com/icsharpcode/AvaloniaILSpy] is the same but for Unix-like systems
 
 ## Where is the game installed?
 Open your Steam Library and then find Kingdoms and Castles
